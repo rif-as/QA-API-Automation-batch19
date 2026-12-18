@@ -3,7 +3,7 @@ const assert = require("assert");
 const { expect } = require("chai");
 
 let token;
-const idName = "Anit"; //ganti untuk user baru
+const idName = "Anita"; //ganti untuk user baru
 const idAge = "25";
 
 describe("Valid Test", function () {
