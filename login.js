@@ -5,7 +5,7 @@ const { expect } = require("chai");
 let token;
 const idUser = Math.floor(Math.random()*1000);
 const idName = `Username${(idUser)}`; 
-const idAge = "25";
+const idAge = Math.floor(Math.random()*100);
 
 describe("Valid Test", function () {
   it("Valid Login", async function () {
