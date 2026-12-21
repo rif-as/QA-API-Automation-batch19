@@ -27,7 +27,7 @@ describe("Valid Test", function () {
 
     const data = await response.json();
     expect(data.message).to.eql("Login successful");
-    console.log(data.message);
+    //console.log(data.message);
 
     token = data.token;
 
@@ -47,7 +47,7 @@ describe("Valid Test", function () {
     expect(response.status).to.equal(200);
 
     const data = await response.json();
-    console.log(data.users.at(-1));
+    //console.log(data.users.at(-1));
   });
 
   it("Valid Add user", async function () {
@@ -70,12 +70,12 @@ describe("Valid Test", function () {
 
     const data = await response.json();
     expect(data.message).to.eql(`User successfully added, Hi ${(idName)}!`);
-    console.log(data.message);
+    //console.log(data.message);
   })
 });
 
 describe("Invalid Test", function () {
-  it("Invalid Username", async function () {
+  it("Already Exist Username", async function () {
     const response = await fetch(
       "https://belajar-bareng.onrender.com/api/add-user",
       {
@@ -93,7 +93,7 @@ describe("Invalid Test", function () {
 
     const data = await response.json();
     expect(data.message).to.eql(`Username \"${(idName)}\" already exists!`);
-    console.log(data.message);
+    //console.log(data.message);
 
     assert.strictEqual(response.status, 400);
     
