@@ -3,7 +3,8 @@ const assert = require("assert");
 const { expect } = require("chai");
 
 let token;
-const idName = "Anita"; //ganti untuk user baru
+const idUser = Math.floor(Math.random()*1000);
+const idName = `Username${(idUser)}`; 
 const idAge = "25";
 
 describe("Valid Test", function () {
